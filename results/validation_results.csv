@@ -1,0 +1,5 @@
+variant,artifact,path,imgsz,precision,recall,map50,map50_95
+large,PyTorch_FP32,C:\Users\User\Downloads\yolov8_l_xl_optimization_pipeline\yolov8_l_xl_optimization\models\large\best.pt,640,0.0125415226641496,0.11722571964992874,0.007101021678168225,0.004713413990547263
+large,ONNX,C:\Users\User\Downloads\yolov8_l_xl_optimization_pipeline\yolov8_l_xl_optimization\models\large\best.onnx,640,0.014696248375886668,0.14263517178333235,0.006072500833387155,0.003798450093625186
+xlarge,PyTorch_FP32,C:\Users\User\Downloads\yolov8_l_xl_optimization_pipeline\yolov8_l_xl_optimization\models\xlarge\best.pt,640,0.0125415226641496,0.11722571964992874,0.007101021678168225,0.004713413990547263
+xlarge,ONNX,C:\Users\User\Downloads\yolov8_l_xl_optimization_pipeline\yolov8_l_xl_optimization\models\xlarge\best.onnx,640,0.014696248375886668,0.14263517178333235,0.006072500833387155,0.003798450093625186

@@ -1,0 +1,49 @@
+project:
+  name: nogor_bahon_yolov8_optimization
+  seed: 42
+
+hardware:
+  device: 0
+  expected_gpu: "NVIDIA GeForce RTX 4060"
+  vram_gb: 8
+
+paths:
+  dataset_yaml: "dataset/data.yaml"
+  video_path: "videos/benchmark.mp4"
+  results_dir: "results"
+
+models:
+  large:
+    checkpoint: "models/large/best.pt"
+  xlarge:
+    checkpoint: "models/xlarge/best.pt"
+
+inference:
+  baseline_imgsz: 640
+  resolutions: [640, 576, 512, 416]
+  batch_sizes: [1]
+  warmup_iterations: 20
+  measured_iterations: 150
+  repeats: 5
+  confidence: 0.25
+  iou: 0.7
+  max_det: 300
+
+validation:
+  imgsz: 640
+  batch: 1
+  workers: 0
+  plots: false
+
+export:
+  imgsz: 640
+  batch: 1
+  dynamic: false
+  simplify: true
+  workspace_gb: 2
+  int8: false
+  int8_calibration_fraction: 0.1
+
+camera:
+  index: 0
+  window_name: "YOLOv8 Live Detection"
